@@ -74,12 +74,21 @@ Google-Play-Store-Analysis/
 ├── data/
 │   └── raw/
 │       ├── googleplaystore.csv
-│       └── googleplaystore_user_reviews.csv
+│       ├── googleplaystore_user_reviews.csv
+│       └── license.txt
 │
 ├── notebooks/
 │   └── google_play_store_analysis.ipynb
 │
 ├── visuals/
+│   ├── top_app_categories.png
+│   ├── category_installs.png
+│   ├── rating_distribution.png
+│   ├── paid_app_price_distribution.png
+│   ├── sentiment_distribution.png
+│   ├── monthly_updates.png
+│   └── rating_vs_sentiment.png
 │
+├── .gitignore
 └── README.md
 ```

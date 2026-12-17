@@ -46,14 +46,25 @@ This project uses two datasets:
 
 1. Clone or download this repository.
 2. Open the project folder in VS Code.
-3. Create and activate a virtual environment.
-    python -m venv .venv
-    .venv\Scripts\Activate.ps1
-4. Install the required libraries:
+3. Create a virtual environment:
+
+   ```powershell
+   python -m venv .venv
+   ```
+
+4. Activate the virtual environment:
+
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+
+5. Install the required libraries:
 
    ```bash
    pip install pandas numpy matplotlib seaborn jupyter
    ```
+
+6. Open and run `notebooks/google_play_store_analysis.ipynb`.
 
 ## Project Structure
 
